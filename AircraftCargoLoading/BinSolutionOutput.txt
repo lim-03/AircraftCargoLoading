@@ -1,0 +1,24 @@
+Bin 1:
+  Item 1: 45.0
+  Item 2: 21.0
+  Item 3: 28.0
+  *Total Load: 94.0kg
+
+Bin 2:
+  Item 4: 75.0
+  *Total Load: 75.0kg
+
+Bin 3:
+  Item 5: 83.0
+  Item 6: 16.0
+  *Total Load: 99.0kg
+
+Bin 4:
+  Item 7: 88.0
+  *Total Load: 88.0kg
+
+Bin 5:
+  Item 8: 27.0
+  Item 9: 25.0
+  *Total Load: 52.0kg
+
